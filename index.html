@@ -1,23 +1,302 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TechNova</title>
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TechNova 🚀 | Tecnologia do Futuro</title>
+<link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/906/906175.png">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:'Poppins',sans-serif;
+background:#050510;
+color:white;
+overflow-x:hidden
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+position:fixed;
+width:100%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(10px);
+z-index:1000
+}
+
+.logo{
+font-family:'Orbitron',sans-serif;
+font-size:24px;
+color:#00eaff
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+transition:.3s
+}
+
+nav a:hover{color:#00eaff}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:0 20px;
+background:radial-gradient(circle at center,#0a0a25,#020208)
+}
+
+.hero h1{
+font-size:60px;
+font-family:'Orbitron',sans-serif;
+margin-bottom:20px;
+animation:fadeUp 1.5s
+}
+
+.hero p{
+max-width:600px;
+opacity:.8;
+animation:fadeUp 2s
+}
+
+.btn{
+margin-top:30px;
+padding:12px 28px;
+border:none;
+background:#00eaff;
+color:#000;
+font-weight:600;
+cursor:pointer;
+border-radius:30px;
+transition:.3s
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00eaff
+}
+
+section{
+padding:100px 10%
+}
+
+.title{
+font-size:40px;
+font-family:'Orbitron',sans-serif;
+margin-bottom:50px;
+text-align:center
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px
+}
+
+.card{
+background:linear-gradient(145deg,#0a0a25,#050512);
+padding:30px;
+border-radius:15px;
+transition:.4s;
+border:1px solid rgba(0,234,255,0.2)
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px rgba(0,234,255,0.4)
+}
+
+.price{
+font-size:32px;
+margin:20px 0;
+color:#00eaff
+}
+
+form{
+max-width:600px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px
+}
+
+input,textarea{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#0a0a20;
+color:white
+}
+
+textarea{min-height:120px}
+
+footer{
+text-align:center;
+padding:40px;
+background:#020208;
+opacity:.7
+}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.glow{
+position:absolute;
+width:600px;
+height:600px;
+background:radial-gradient(circle,#00eaff33,transparent 60%);
+filter:blur(80px);
+animation:move 10s infinite alternate
+}
+
+@keyframes move{
+from{transform:translate(-100px,-100px)}
+to{transform:translate(100px,100px)}
+}
+</style>
 </head>
+
 <body>
-    <header>
-        <h1>Welcome to TechNova</h1>
-    </header>
-    <main>
-        <section>
-            <h2>Your hub for tech news.</h2>
-            <p>Stay updated with the latest trends in technology.</p>
-        </section>
-    </main>
-    <footer>
-        <p>&copy; 2026 TechNova. All rights reserved.</p>
-    </footer>
+
+<div class="glow"></div>
+
+<header>
+<div class="logo">TechNova</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#planos">Planos</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Futuro da Tecnologia</h1>
+<p>Soluções digitais avançadas para empresas que querem dominar o futuro. Automação, desenvolvimento e inovação em um só lugar.</p>
+<button class="btn" onclick="scrollToPlanos()">Ver Planos</button>
+</section>
+
+<section id="planos">
+<h2 class="title">Planos TechNova</h2>
+<div class="cards">
+
+<div class="card">
+<h3>Starter</h3>
+<p class="price">R$49/mês</p>
+<p>Site básico</p>
+<p>Suporte email</p>
+<p>Hospedagem básica</p>
+<button class="btn">Assinar</button>
+</div>
+
+<div class="card">
+<h3>Professional</h3>
+<p class="price">R$129/mês</p>
+<p>Site profissional</p>
+<p>Automação</p>
+<p>Suporte prioritário</p>
+<button class="btn">Assinar</button>
+</div>
+
+<div class="card">
+<h3>Enterprise</h3>
+<p class="price">R$299/mês</p>
+<p>Sistemas personalizados</p>
+<p>IA integrada</p>
+<p>Suporte 24h</p>
+<button class="btn">Assinar</button>
+</div>
+
+</div>
+</section>
+
+<section id="contato">
+<h2 class="title">Contato</h2>
+<form onsubmit="enviarForm(event)">
+<input type="text" placeholder="Seu nome" required>
+<input type="email" placeholder="Seu email" required>
+<textarea placeholder="Sua mensagem"></textarea>
+<button class="btn" type="submit">Enviar Mensagem</button>
+</form>
+</section>
+
+<footer>
+<p>© 2026 TechNova - Tecnologia e Inovação</p>
+</footer>
+
+<script>
+function scrollToPlanos(){
+document.getElementById('planos').scrollIntoView({behavior:'smooth'})
+}
+
+function enviarForm(e){
+e.preventDefault()
+alert('Mensagem enviada com sucesso! Em breve entraremos em contato.')
+}
+</script>
+
+<section id="servicos">
+<h2 class="title">Tecnologias que Usamos</h2>
+<div class="cards">
+<div class="card"><h3>Inteligência Artificial</h3><p>Soluções modernas com IA para automação de empresas.</p></div>
+<div class="card"><h3>Desenvolvimento Web</h3><p>Sites rápidos, modernos e preparados para escalar.</p></div>
+<div class="card"><h3>Cloud Computing</h3><p>Infraestrutura segura e escalável em nuvem.</p></div>
+<div class="card"><h3>Cybersecurity</h3><p>Proteção digital avançada para empresas.</p></div>
+</div>
+</section>
+
+<section id="estatisticas">
+<h2 class="title">Resultados TechNova</h2>
+<div class="cards">
+<div class="card"><h3>+120</h3><p>Projetos entregues</p></div>
+<div class="card"><h3>+80</h3><p>Clientes satisfeitos</p></div>
+<div class="card"><h3>24/7</h3><p>Suporte técnico</p></div>
+<div class="card"><h3>99.9%</h3><p>Uptime de servidores</p></div>
+</div>
+</section>
+
+<section id="depoimentos">
+<h2 class="title">Depoimentos</h2>
+<div class="cards">
+<div class="card"><p>"A TechNova transformou nosso negócio digital."</p><strong>— Cliente Empresa X</strong></div>
+<div class="card"><p>"Equipe extremamente profissional e inovadora."</p><strong>— Startup Y</strong></div>
+<div class="card"><p>"Tecnologia de outro nível."</p><strong>— Empresa Z</strong></div>
+</div>
+</section>
+
+<section id="newsletter">
+<h2 class="title">Receba Novidades TechNova</h2>
+<form onsubmit="newsletter(event)">
+<input type="email" placeholder="Digite seu email" required>
+<button class="btn">Inscrever</button>
+</form>
+</section>
+
+<script>
+function newsletter(e){
+e.preventDefault();
+alert('Você entrou na lista da TechNova!');
+}
+
+window.addEventListener('scroll',()=>{
+const cards=document.querySelectorAll('.card');
+cards.forEach(card=>{
+const top=card.getBoundingClientRect().top;
+if(top<window.innerHeight-50){
+card.style.opacity=1;
+card.style.transform='translateY(0)';
+}
+});
+});
+</script>
+
 </body>
 </html>
